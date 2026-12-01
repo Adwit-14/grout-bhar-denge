@@ -1,0 +1,19 @@
+{
+  "name": "grout-bhar-denge",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Grout Bhar Denge: a 3D satisfying-repair casual game (three.js + Vite).",
+  "scripts": {
+    "assets": "node scripts/decode-assets.mjs",
+    "dev": "npm run assets && vite --host",
+    "build": "npm run assets && vite build",
+    "preview": "vite preview --host"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.0"
+  }
+}
