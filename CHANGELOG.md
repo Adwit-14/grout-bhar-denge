@@ -5,3 +5,6 @@
 
 ## 0.1.0
 - First playable version: 8 repair places, mason character, reel audio line, progression, shop, daily reward.
+
+## Notes
+- Deploys run from GitHub Actions on every push to main.
